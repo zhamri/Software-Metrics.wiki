@@ -1,6 +1,7 @@
 ## List of Tools:
 
 1. [SonarJava](https://docs.sonarqube.org/display/PLUG/SonarJava)
+1. [JDepend](https://github.com/clarkware/jdepend)
 
 ## References:
 
